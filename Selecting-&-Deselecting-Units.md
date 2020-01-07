@@ -1,6 +1,6 @@
 There are multiple ways to select & Deselect units in the game They are as follows:
 
-**Select a unit **- Right click the unit.
+**Select a unit**- Right click the unit.
 
 **Deselect a unit** - Right click while sneaking (shift key by default)
 
