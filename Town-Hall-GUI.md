@@ -6,17 +6,29 @@ Welcome to where you'll spend a lot of your time during an RTSCraft match! Diffe
 
 Note that if you can't afford a certain option, it will have a red number for the insufficient resource. This is true for each tab in the GUI. Red number = Insufficient Amount.
 
+***
+
+
 [picture of the troop tab]
+
 The next tab has all the troop production buildings. Some buildings are locked behind research (noted by a little padlock icon on the button). You'll have to build a research center and complete the specific research to unlock them.
+***
 
 [picture of the misc tab]
+
 Description.
+***
 
 [picture of the units tab]
+
 Description.
+***
 
 [picture of the research tab]
+
 Description.
+***
 
 [picture of the options tab]
+
 Description.
