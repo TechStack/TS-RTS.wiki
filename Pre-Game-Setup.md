@@ -1,1 +1,1 @@
-Teams, GUI, Play Area, Map-making.
+Teams, Spectator, and GUI info.
