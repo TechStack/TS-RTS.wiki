@@ -1,0 +1,1 @@
+This page will house all the information about resources.
