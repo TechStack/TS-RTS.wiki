@@ -1,6 +1,6 @@
 # The Town Hall GUI
 
-[picture of the GUI default tab]
+![Town Hall Gui - Economy Screen](https://github.com/TechStack/TS-RTS/blob/master/WikiFiles/Images/TownHall%20menu%20-%20Economy.png?raw=true)
 
 Welcome to where you'll spend a lot of your time during an RTSCraft match! Different groups and actions are sorted on individual tabs at the top. If you hover over each tab, you can see the name for that group. The initial view when pulling up the GUI is the "Resource Production" tab (shown above). Here, you can see all the resource-related buildings you can buy, and what their prices are.
 
